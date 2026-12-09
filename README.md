@@ -9,5 +9,5 @@ When p53 is lost, the expression can increase, decrease or stay the same. If the
 This project uses patient data to compare gene expression between tumours that have a TP53 mutation and wild types. 
 My particular gene is ZMAT3 and my cancer type is LIHC.
 
-###How to run notebook
+### How to run notebook
 
